@@ -66,6 +66,12 @@ Compare the result with the published digest. Matching hashes verify file identi
 
 Nightfall is free and will remain free. If you enjoy using it and would like to support its continued development, you can [support Nightfall on Ko-fi](https://ko-fi.com/vr6a3). Donations are entirely optional.
 
+## License and source availability
+
+Original Nightfall code in this repository is licensed under [GNU GPL v3.0](LICENSE). Third-party assets, game artwork, screenshots, trademarks and dependencies remain subject to their respective rights and licenses; this license does not grant rights to Bloodborne assets.
+
+The desktop application is intended to become open source under GPL v3. Its corresponding source code and build instructions are not yet published in this repository. The existing binary release is not represented as a complete GPL source distribution. See [source publication checklist](SOURCE_RELEASE.md) for the remaining work.
+
 ## Feedback
 
 [Open an issue](https://github.com/VR6A3/Nightfall/issues/new) with the affected area or item, what you expected and what happened. Please keep personal save files out of public issues.
