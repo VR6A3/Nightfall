@@ -73,6 +73,14 @@ Get-FileHash .\NightfallV1.zip -Algorithm SHA256
 
 Compare the result with the published digest. Matching hashes verify file identity, not safety. If antivirus flags the file, do not bypass warnings blindly; see [Security](SECURITY.md). No antivirus detection is asserted to be a confirmed false positive.
 
+## Beyond Bloodborne
+
+Nightfall began as a companion for Bloodborne, but the long-term vision is to bring the same thoughtful, spoiler-aware completion tracking to other Souls games and eventually beyond the genre.
+
+Potential future projects include Demon's Souls, the Dark Souls trilogy, Sekiro and Elden Ring, with game-specific quest guides, maps, collection tracking and save integration where feasible. Each game deserves a companion tailored to its own mechanics rather than a generic checklist.
+
+Bloodborne remains the current priority. These are aspirations, not announced releases or confirmed development commitments.
+
 ## Support Nightfall
 
 Nightfall is free and will remain free. If you enjoy using it and would like to support its continued development, you can [support Nightfall on Ko-fi](https://ko-fi.com/vr6a3). Donations are entirely optional.
