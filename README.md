@@ -1,6 +1,6 @@
 # Nightfall
 
-![Nightfall — The Hunter’s Compendium](assets/nightfall-banner.jpg)
+![Nightfall](assets/moon-480.jpg)
 
 [![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png)
 
@@ -30,34 +30,34 @@ Please tell us your operating system, emulator or port version, Nightfall versio
 - **Track four hunters** with separate checklists, notes and NG+ cycles. Review what carries over before starting a new cycle.
 - **Choose a theme** or let Nightfall follow the world phase of an imported hunter.
 
-[![Nightfall overview with four hunter profiles](screens/overview.png)](screens/overview.png)
+[![Nightfall overview with four hunter profiles](screens/overview.svg)](screens/overview.svg)
 
-[Open overview full size](screens/overview.png)
+[Open overview full size](screens/overview.svg)
 
 ### Maps and collections
 
-[![Central Yharnam map and pickup checklist](screens/map.png)](screens/map.png)
+[![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg)
 
-[Open map full size](screens/map.png)
+[Open map full size](screens/map.svg)
 
 Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups as you go, or filter the map to show what remains.
 
-[![Weapon collection checklist](screens/weapons.png)](screens/weapons.png)
+[![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg)
 
-[Open weapons full size](screens/weapons.png)
+[Open Hunter Tools full size](screens/tools.svg)
 
 <details>
 <summary>NPC quests and boss records (contains spoilers)</summary>
 
-[![NPC quest selection](screens/quests.png)](screens/quests.png)
+[![NPC quest selection](screens/quests.svg)](screens/quests.svg)
 
-[![Boss records](screens/bosses.png)](screens/bosses.png)
+[![Boss records](screens/bosses.svg)](screens/bosses.svg)
 
-[Open quests full size](screens/quests.png) · [Open bosses full size](screens/bosses.png)
+[Open quests full size](screens/quests.svg) · [Open bosses full size](screens/bosses.svg)
 
 </details>
 
-*Desktop previews from the Nightfall project gallery; details may vary by version.*
+
 
 ## Getting started
 

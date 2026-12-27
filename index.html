@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nightfall — Bloodborne companion for Windows</title>
 <meta name="description" content="An offline Bloodborne tracker for Windows. Follow NPC quests, find pickups on interactive maps and track four hunters through New Game Plus. Includes The Old Hunters.">
-<meta property="og:title" content="Nightfall — Bloodborne companion"><meta property="og:image" content="https://vr6a3.github.io/Nightfall/assets/social-preview.jpg">
+<meta property="og:title" content="Nightfall — Bloodborne companion"><meta property="og:image" content="https://vr6a3.github.io/Nightfall/assets/moon-640.jpg">
 <meta property="og:description" content="A free, offline Bloodborne and The Old Hunters companion."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.webp">
 <style>
@@ -29,11 +29,11 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10
 <main><header class="hero"><div class="wrap"><div class="eyebrow">Bloodborne &nbsp; / &nbsp; Windows x64</div><h1>Nightfall</h1>
 <p>Track quests, find missing gear and plan your next playthrough of Bloodborne and The Old Hunters.</p>
 <div class="links"><a class="cta" href="https://github.com/VR6A3/Nightfall/releases/latest">Download Nightfall</a><a class="cta support-cta" href="https://ko-fi.com/vr6a3">Support on Ko-fi</a><a href="https://github.com/VR6A3/Nightfall/releases">View releases ↗</a></div></div></header>
-<section class="wrap" id="preview"><div class="eyebrow">Inside Nightfall</div><div class="row"><h2>Desktop preview</h2><a id="full" href="screens/overview.png" target="_blank" rel="noopener">Open full size ↗</a></div>
+<section class="wrap" id="preview"><div class="eyebrow">Inside Nightfall</div><div class="row"><h2>Desktop preview</h2><a id="full" href="screens/overview.svg" target="_blank" rel="noopener">Open full size ↗</a></div>
 <div class="tabs" role="group" aria-label="Preview screens">
-<button aria-pressed="true" data-id="overview">Overview</button><button aria-pressed="false" data-id="map">Maps</button><button aria-pressed="false" data-id="quests">NPC quests (spoilers)</button><button aria-pressed="false" data-id="weapons">Weapons</button><button aria-pressed="false" data-id="bosses">Bosses (spoilers)</button>
+<button aria-pressed="true" data-id="overview">Overview</button><button aria-pressed="false" data-id="map">Maps</button><button aria-pressed="false" data-id="quests">NPC quests (spoilers)</button><button aria-pressed="false" data-id="tools">Hunter Tools</button><button aria-pressed="false" data-id="bosses">Bosses (spoilers)</button>
 </div>
-<figure><img src="screens/overview.png" width="1440" height="810" id="screen" alt="Nightfall home screen with four hunter profiles"><figcaption aria-live="polite" id="caption">Keep up to four hunters, each with a separate checklist, journal and New Game Plus cycle.</figcaption></figure><p class="preview-note">Desktop previews from the Nightfall project gallery; details may vary by version.</p><noscript><p><a href="screens/map.png">Maps</a> · <a href="screens/weapons.png">Weapons</a> · <a href="screens/quests.png">NPC quests (spoilers)</a> · <a href="screens/bosses.png">Bosses (spoilers)</a></p></noscript>
+<figure><img src="screens/overview.svg" width="1440" height="900" id="screen" alt="Nightfall home screen with four hunter profiles"><figcaption aria-live="polite" id="caption">Keep up to four hunters, each with a separate checklist, journal and New Game Plus cycle.</figcaption></figure><noscript><p><a href="screens/map.svg">Maps</a> · <a href="screens/tools.svg">Hunter Tools</a> · <a href="screens/quests.svg">NPC quests (spoilers)</a> · <a href="screens/bosses.svg">Bosses (spoilers)</a></p></noscript>
 <div class="grid"><article><h3>Find a pickup</h3><p>Search for a weapon or rune and jump to its pin. Track pickups across 27 area maps and 31 Chalice Dungeon layers.</p></article>
 <article><h3>Catch a missed step</h3><p>Check NPC quest deadlines before moving the story forward. Spoiler-Free Mode lets you reveal one entry at a time.</p></article>
 <article><h3>Start the next cycle</h3><p>Review what carries over before resetting story progress. Keep your equipment checks, notes and Chalice progress.</p></article></div></section>
@@ -45,10 +45,10 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10
 </main>
 <footer class="wrap"><div class="row"><strong>Nightfall by VR6 and his wife</strong><a href="https://github.com/VR6A3/Nightfall/issues/new">Report an issue ↗</a></div><p>Built by fans, for the Bloodborne community. Thanks to everyone who shares feedback, tests compatibility or supports development.</p><p>Unofficial fan project. Bloodborne and The Old Hunters belong to their respective rights holders. Nightfall is independent of FromSoftware and Sony Interactive Entertainment.</p></footer>
 <script>
-const captions={overview:document.querySelector('#caption').textContent,map:'Central Yharnam with numbered pickups and the corresponding map checklist.',quests:'Open a character portrait to follow their quest in order. The base game and DLC have separate tabs.',weapons:'Track weapon pickups in your collection checklist.',bosses:'Review boss records across the main game, The Old Hunters and Chalice Dungeons (spoilers).'};
+const captions={overview:document.querySelector('#caption').textContent,map:'Central Yharnam with numbered pickups and the corresponding map checklist.',quests:'Open a character portrait to follow their quest in order. The base game and DLC have separate tabs.',tools:'Explore Hunter Tools by pickup area.',bosses:'Review boss records across the main game, The Old Hunters and Chalice Dungeons (spoilers).'};
 const buttons=document.querySelectorAll('.tabs button');
 buttons.forEach(b=>b.onclick=()=>{
-const id=b.dataset.id, path='screens/'+id+'.png';
+const id=b.dataset.id, path='screens/'+id+'.svg';
 buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
 document.querySelector('#screen').src=path;
 document.querySelector('#screen').alt=b.textContent+' in Nightfall';
