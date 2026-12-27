@@ -4,7 +4,7 @@ An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a
 
 [Screens](#inside-the-app) · [Releases](https://github.com/alexsteel022-ux/Nightfall/releases) · [Report an issue](https://github.com/alexsteel022-ux/Nightfall/issues/new)
 
-[![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](screens/overview.svg)
+[![Nightfall overview in the Midnight theme, with four hunter profiles](https://raw.githubusercontent.com/alexsteel022-ux/Nightfall/af6f41b2e82d36483a4940d2f169ae5eaf4ae217/screens/overview.svg)](screens/overview.svg)
 
 ## Inside the app
 
@@ -15,18 +15,18 @@ An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a
 
 ### Maps and collections
 
-[![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg)
+[![Central Yharnam map and pickup checklist](https://raw.githubusercontent.com/alexsteel022-ux/Nightfall/af6f41b2e82d36483a4940d2f169ae5eaf4ae217/screens/map.svg)](screens/map.svg)
 
 Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups as you go, or filter the map to show what remains.
 
-[![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg)
+[![Hunter Tools grouped by pickup area](https://raw.githubusercontent.com/alexsteel022-ux/Nightfall/af6f41b2e82d36483a4940d2f169ae5eaf4ae217/screens/tools.svg)](screens/tools.svg)
 
 <details>
 <summary>NPC quests and boss records (contains spoilers)</summary>
 
-![NPC quest selection in the Sunset theme](screens/quests.svg)
+![NPC quest selection in the Sunset theme](https://raw.githubusercontent.com/alexsteel022-ux/Nightfall/af6f41b2e82d36483a4940d2f169ae5eaf4ae217/screens/quests.svg)
 
-![Boss records in the Bloodmoon theme](screens/bosses.svg)
+![Boss records in the Bloodmoon theme](https://raw.githubusercontent.com/alexsteel022-ux/Nightfall/af6f41b2e82d36483a4940d2f169ae5eaf4ae217/screens/bosses.svg)
 
 </details>
 
