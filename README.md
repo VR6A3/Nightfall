@@ -1,6 +1,6 @@
 # Nightfall
 
-![Nightfall](assets/moon-480.jpg)
+![Nightfall](assets/banner.jpg)
 
 [![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png)
 
@@ -30,30 +30,30 @@ Please tell us your operating system, emulator or port version, Nightfall versio
 - **Track four hunters** with separate checklists, notes and NG+ cycles. Review what carries over before starting a new cycle.
 - **Choose a theme** or let Nightfall follow the world phase of an imported hunter.
 
-[![Nightfall overview with four hunter profiles](screens/overview.svg)](screens/overview.svg)
+[![Nightfall overview with four hunter profiles](screens/overview.png)](screens/overview.png)
 
-[Open overview full size](screens/overview.svg)
+[Open overview full size](screens/overview.png)
 
 ### Maps and collections
 
-[![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg)
+[![Iosefka’s Clinic map and pickup checklist](screens/map.png)](screens/map.png)
 
-[Open map full size](screens/map.svg)
+[Open map full size](screens/map.png)
 
 Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups as you go, or filter the map to show what remains.
 
-[![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg)
+[![Hunter Tools grouped by pickup area](screens/tools.png)](screens/tools.png)
 
-[Open Hunter Tools full size](screens/tools.svg)
+[Open Hunter Tools full size](screens/tools.png)
 
 <details>
 <summary>NPC quests and boss records (contains spoilers)</summary>
 
-[![NPC quest selection](screens/quests.svg)](screens/quests.svg)
+[![NPC quest selection](screens/quests.png)](screens/quests.png)
 
-[![Boss records](screens/bosses.svg)](screens/bosses.svg)
+[![Boss records](screens/bosses.png)](screens/bosses.png)
 
-[Open quests full size](screens/quests.svg) · [Open bosses full size](screens/bosses.svg)
+[Open quests full size](screens/quests.png) · [Open bosses full size](screens/bosses.png)
 
 </details>
 
@@ -113,7 +113,7 @@ The desktop application is intended to become open source under GPL v3. Its corr
 
 ## Credits
 
-**VR6 and his wife** — creators of Nightfall, built by fans for the Bloodborne community. Thank you to every hunter who uses the tool, shares feedback, reports issues or supports development.
+**VR6 and his wife Red** — creators of Nightfall, built by fans for the Bloodborne community. Thank you to every hunter who uses the tool, shares feedback, reports issues or supports development.
 
 ## Feedback
 
@@ -121,4 +121,4 @@ The desktop application is intended to become open source under GPL v3. Its corr
 
 ---
 
-Created by **VR6 and his wife**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
+Created by **VR6 and his wife Red**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
