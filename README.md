@@ -13,7 +13,7 @@ An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a
 [![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](screens/overview.svg)
 
 > [!IMPORTANT]
-> **Current testing scope:** Nightfall v1.0 has only been tested by its creator on Windows with SuperMendo's Bloodborne PC port. No other game versions, emulator saves or operating systems have been validated. Linux and shadPS4 save support are planned, not available features.
+> **Current testing scope:** Nightfall v1.0 has only been tested by its creator on Windows with SuperMendo's Bloodborne PC port. Other implementations may already be compatible due to shared save structures, but official compatibility remains pending further testing. Native Linux support is planned.
 
 ## Inside the app
 
@@ -52,9 +52,9 @@ Nightfall runs alongside the game on Windows x64. It stores progress locally and
 | Platform / save source | Status |
 | --- | --- |
 | Windows + SuperMendo PC port | ✅ Creator-tested |
-| Windows + shadPS4 saves | 🟡 Planned — untested |
+| Windows + shadPS4 saves | 🟡 Potentially compatible — untested |
 | Native Linux / Steam Deck | 🟡 Planned — untested |
-| Other PC ports or versions | ⚪ Unverified |
+| Other PC ports or versions | 🟡 Potentially compatible — untested |
 | Original PS4 saves | ⚪ Unverified |
 
 Only the SuperMendo PC port has been tested. Compatibility with other raw `userdata` files is not guaranteed. Manual tracking does not require a save import. See the [roadmap](ROADMAP.md) for upcoming compatibility work.
