@@ -28,3 +28,11 @@ Other implementations may already be compatible due to shared save structures; o
 Other PC ports and original PS4 saves remain unverified. No compatibility or release date is promised.
 
 Priorities may change based on community feedback. No dates are promised.
+
+## Long-term vision — beyond Bloodborne
+
+Nightfall began as a companion for Bloodborne, but the long-term vision is to bring the same thoughtful, spoiler-aware completion tracking to other Souls games and eventually beyond the genre.
+
+Potential future projects include Demon's Souls, the Dark Souls trilogy, Sekiro and Elden Ring, with game-specific quest guides, maps, collection tracking and save integration where feasible. Each game deserves a companion tailored to its own mechanics rather than a generic checklist.
+
+Bloodborne remains the current priority. These are aspirations, not announced releases or confirmed development commitments.
