@@ -1,46 +1,42 @@
-<div align="center">
+# Nightfall
 
-# N I G H T F A L L
+An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
 
-### The hunt is never truly over.
+[Website](https://alexsteel022-ux.github.io/Nightfall/) · [Releases](https://github.com/alexsteel022-ux/Nightfall/releases) · [Report an issue](https://github.com/alexsteel022-ux/Nightfall/issues/new)
 
-**A standalone Bloodborne completionist companion for Windows.**
+[![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](https://alexsteel022-ux.github.io/Nightfall/#preview)
 
-[Official website](https://alexsteel022-ux.github.io/Nightfall/) · [Downloads](https://github.com/alexsteel022-ux/Nightfall/releases) · [Report an issue](https://github.com/alexsteel022-ux/Nightfall/issues)
+## Inside the app
 
-Made by **VR6**
+| [![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg) | [![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg) |
+|:---|:---|
+| **Interactive maps** • 27 area maps and 31 Chalice layers | **Collections** • Progress by item and location |
 
-</div>
+- **Search** for a weapon, rune, quest, farming glyph or journal note. Open a matching map result to jump to the pickup.
+- **Follow 26 NPC quests** and check 61 missable events before advancing the story. Spoiler-Free Mode hides details until you choose to reveal them.
+- **Track four hunters** with separate checklists, notes and NG+ cycles. Review what carries over before starting a new cycle.
+- **Choose a theme** or let Nightfall follow the world phase of an imported hunter.
 
----
+[View all five screens](https://alexsteel022-ux.github.io/Nightfall/#preview) · The NPC and boss views contain spoilers.
 
-## Your complete hunter's companion
+## Getting started
 
-Nightfall brings progression, collection tracking and quest guidance together in one dedicated desktop interface, covering Bloodborne and The Old Hunters.
+Nightfall runs alongside the game on Windows x64. It stores progress locally and requires no account.
 
-| Feature | Description |
-| --- | --- |
-| Progression | Main hunt and individual endings |
-| NPC quests | Ordered quest steps and interactions |
-| Missable events | Progression cutoffs and important opportunities |
-| Maps | Area and chalice dungeon layouts |
-| Collections | Bosses, weapons, runes, gestures and hunter tools |
-| Blood gems | Dedicated gem guidance |
-| Hunter profiles | Track multiple playthroughs |
-| Save import | Supported save imports and automatic moon-phase themes |
-| Appearance | Selectable moon-phase themes |
+1. Download the Windows ZIP from [Releases](https://github.com/alexsteel022-ux/Nightfall/releases) when a build is available.
+2. Extract the ZIP and run `Nightfall.exe`.
+3. Select an empty profile and name your hunter, or choose **Import PC save**.
 
-## Installation
+### Save import
 
-1. Visit [GitHub Releases](https://github.com/alexsteel022-ux/Nightfall/releases).
-2. Download the Nightfall ZIP when published.
-3. Extract the archive.
-4. Launch `Nightfall.exe`.
+Nightfall reads a supported raw PC `userdata` file and previews the matches. Applying them updates your Nightfall checklist and leaves your game file untouched. Items carried over from NG+ can produce matches from earlier cycles.
 
-Back up original saves before using save import.
+To move a profile to another PC, use **Settings → Saves → Transfer checklist**. The JSON file contains your tracker progress, not a playable game save.
 
 ## Feedback
 
-[Report a bug or suggest an improvement](https://github.com/alexsteel022-ux/Nightfall/issues/new).
+[Open an issue](https://github.com/alexsteel022-ux/Nightfall/issues/new) with the affected area or item, what you expected and what happened. Please keep personal save files out of public issues.
 
-Nightfall is an unofficial fan project by VR6, not affiliated with FromSoftware or Sony Interactive Entertainment. Bloodborne belongs to its respective rights holders. This repository contains the public website and documentation, not the desktop application source.
+---
+
+Created by **VR6**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
