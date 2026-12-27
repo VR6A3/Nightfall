@@ -2,22 +2,33 @@
 
 An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
 
-[Website](https://alexsteel022-ux.github.io/Nightfall/) · [Releases](https://github.com/alexsteel022-ux/Nightfall/releases) · [Report an issue](https://github.com/alexsteel022-ux/Nightfall/issues/new)
+[Screens](#inside-the-app) · [Releases](https://github.com/alexsteel022-ux/Nightfall/releases) · [Report an issue](https://github.com/alexsteel022-ux/Nightfall/issues/new)
 
-[![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](https://alexsteel022-ux.github.io/Nightfall/#preview)
+[![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](screens/overview.svg)
 
 ## Inside the app
-
-| [![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg) | [![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg) |
-|:---|:---|
-| **Interactive maps** • 27 area maps and 31 Chalice layers | **Collections** • Progress by item and location |
 
 - **Search** for a weapon, rune, quest, farming glyph or journal note. Open a matching map result to jump to the pickup.
 - **Follow 26 NPC quests** and check 61 missable events before advancing the story. Spoiler-Free Mode hides details until you choose to reveal them.
 - **Track four hunters** with separate checklists, notes and NG+ cycles. Review what carries over before starting a new cycle.
 - **Choose a theme** or let Nightfall follow the world phase of an imported hunter.
 
-[View all five screens](https://alexsteel022-ux.github.io/Nightfall/#preview) · The NPC and boss views contain spoilers.
+### Maps and collections
+
+[![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg)
+
+Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups as you go, or filter the map to show what remains.
+
+[![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg)
+
+<details>
+<summary>NPC quests and boss records (contains spoilers)</summary>
+
+![NPC quest selection in the Sunset theme](screens/quests.svg)
+
+![Boss records in the Bloodmoon theme](screens/bosses.svg)
+
+</details>
 
 ## Getting started
 
