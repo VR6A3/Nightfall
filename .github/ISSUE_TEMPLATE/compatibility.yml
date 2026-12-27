@@ -1,0 +1,41 @@
+name: Compatibility test result
+description: Tell us how Nightfall works with shadPS4, another PC implementation, or a different platform.
+title: "[Compatibility]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for testing! Only Windows + SuperMendo's PC port is creator-tested. Use a copy of your own save. Do not attach personal save files, credentials or sensitive logs."
+  - type: input
+    id: version
+    attributes:
+      label: Nightfall version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and emulator / port version
+      placeholder: "Windows 11, shadPS4 version …"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Test result
+      options:
+        - Manual tracking works
+        - Save import preview matches
+        - Save import partially matches
+        - Save import fails
+        - Application does not launch
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe the save format (if known), steps, and which values matched or did not match. Include only non-sensitive details.
+    validations:
+      required: true

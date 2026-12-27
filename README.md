@@ -1,19 +1,27 @@
 # Nightfall
 
-[![Release](https://img.shields.io/github/v/release/VR6A3/Nightfall)](https://github.com/VR6A3/Nightfall/releases/latest) [![Downloads](https://img.shields.io/github/downloads/VR6A3/Nightfall/total)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-blue) ![Free](https://img.shields.io/badge/Price-Free-green) [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B)](https://ko-fi.com/vr6a3)
+![Nightfall — The Hunter’s Compendium](assets/nightfall-banner.jpg)
 
-[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [FAQ](FAQ.md) · [Security](SECURITY.md)
+[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png)
 
 An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
 
-**[Download Nightfall v1.0 for Windows](https://github.com/VR6A3/Nightfall/releases/latest/download/NightfallV1.zip)**
+[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/latest) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
 
-[Screens](#inside-the-app) · [Releases](https://github.com/VR6A3/Nightfall/releases) · [Report an issue](https://github.com/VR6A3/Nightfall/issues/new)
+**[Download latest release](https://github.com/VR6A3/Nightfall/releases/latest) · [Support Nightfall on Ko-fi](https://ko-fi.com/vr6a3)**
 
-[![Nightfall overview in the Midnight theme, with four hunter profiles](screens/overview.svg)](screens/overview.svg)
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [FAQ](FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+
+## Compatibility testing — hunters wanted!
 
 > [!IMPORTANT]
-> **Current testing scope:** Nightfall v1.0 has only been tested by its creator on Windows with SuperMendo's Bloodborne PC port. Other implementations may already be compatible due to shared save structures, but official compatibility remains pending further testing. Native Linux support is planned.
+> **Creator-tested configuration:** Windows with SuperMendo's Bloodborne PC port is the only setup tested by the creator. Other implementations may already work because of shared save structures, but compatibility is not confirmed. Native Linux support is planned.
+
+**Using shadPS4 or another Bloodborne PC implementation? We would love your help!** Try manual tracking or the read-only save import on a copy of your own save, then let us know what works and what doesn't.
+
+[Report a compatibility result](https://github.com/VR6A3/Nightfall/issues/new?template=compatibility.yml) · [Full compatibility details](#save-import-and-compatibility)
+
+Please tell us your operating system, emulator or port version, Nightfall version, and whether the import preview matches your hunter. Never upload personal saves or sensitive logs publicly.
 
 ## Inside the app
 
@@ -22,28 +30,40 @@ An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a
 - **Track four hunters** with separate checklists, notes and NG+ cycles. Review what carries over before starting a new cycle.
 - **Choose a theme** or let Nightfall follow the world phase of an imported hunter.
 
+[![Nightfall overview with four hunter profiles](screens/overview.png)](screens/overview.png)
+
+[Open overview full size](screens/overview.png)
+
 ### Maps and collections
 
-[![Central Yharnam map and pickup checklist](screens/map.svg)](screens/map.svg)
+[![Central Yharnam map and pickup checklist](screens/map.png)](screens/map.png)
+
+[Open map full size](screens/map.png)
 
 Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups as you go, or filter the map to show what remains.
 
-[![Hunter Tools grouped by pickup area](screens/tools.svg)](screens/tools.svg)
+[![Weapon collection checklist](screens/weapons.png)](screens/weapons.png)
+
+[Open weapons full size](screens/weapons.png)
 
 <details>
 <summary>NPC quests and boss records (contains spoilers)</summary>
 
-![NPC quest selection in the Sunset theme](screens/quests.svg)
+[![NPC quest selection](screens/quests.png)](screens/quests.png)
 
-![Boss records in the Bloodmoon theme](screens/bosses.svg)
+[![Boss records](screens/bosses.png)](screens/bosses.png)
+
+[Open quests full size](screens/quests.png) · [Open bosses full size](screens/bosses.png)
 
 </details>
+
+*Desktop previews from the Nightfall project gallery; details may vary by version.*
 
 ## Getting started
 
 Nightfall runs alongside the game on Windows x64. It stores progress locally and requires no account.
 
-1. [Download the Windows ZIP](https://github.com/VR6A3/Nightfall/releases/latest/download/NightfallV1.zip) from the published release.
+1. [Open the latest release](https://github.com/VR6A3/Nightfall/releases/latest) and download the Windows ZIP under Assets.
 2. Extract the ZIP and run `Nightfall.exe`.
 3. Select an empty profile and name your hunter, or choose **Import PC save**.
 
@@ -65,7 +85,7 @@ To move a profile to another PC, use **Settings → Saves → Transfer checklist
 
 ## Download verification
 
-The SHA-256 digest published by GitHub for `NightfallV1.zip` is listed in [SHA256SUMS.txt](SHA256SUMS.txt). In PowerShell, from the download folder, run:
+For [release 1.0.0](https://github.com/VR6A3/Nightfall/releases/tag/1.0.0), the SHA-256 digest published by GitHub for `NightfallV1.zip` is listed in [SHA256SUMS.txt](SHA256SUMS.txt). In PowerShell, from the download folder, run:
 
 ```powershell
 Get-FileHash .\NightfallV1.zip -Algorithm SHA256
@@ -91,10 +111,14 @@ Original Nightfall code in this repository is licensed under [GNU GPL v3.0](LICE
 
 The desktop application is intended to become open source under GPL v3. Its corresponding source code and build instructions are not yet published in this repository. The existing binary release is not represented as a complete GPL source distribution. See [source publication checklist](SOURCE_RELEASE.md) for the remaining work.
 
+## Credits
+
+**VR6 and his wife** — creators of Nightfall, built by fans for the Bloodborne community. Thank you to every hunter who uses the tool, shares feedback, reports issues or supports development.
+
 ## Feedback
 
 [Open an issue](https://github.com/VR6A3/Nightfall/issues/new) with the affected area or item, what you expected and what happened. Please keep personal save files out of public issues.
 
 ---
 
-Created by **VR6**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
+Created by **VR6 and his wife**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
