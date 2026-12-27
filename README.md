@@ -1,5 +1,9 @@
 # Nightfall
 
+[![Release](https://img.shields.io/github/v/release/VR6A3/Nightfall)](https://github.com/VR6A3/Nightfall/releases/latest) [![Downloads](https://img.shields.io/github/downloads/VR6A3/Nightfall/total)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-blue) ![Free](https://img.shields.io/badge/Price-Free-green) [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B)](https://ko-fi.com/vr6a3)
+
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [FAQ](FAQ.md) · [Security](SECURITY.md)
+
 An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
 
 **[Download Nightfall v1.0 for Windows](https://github.com/VR6A3/Nightfall/releases/latest/download/NightfallV1.zip)**
@@ -40,11 +44,23 @@ Nightfall runs alongside the game on Windows x64. It stores progress locally and
 2. Extract the ZIP and run `Nightfall.exe`.
 3. Select an empty profile and name your hunter, or choose **Import PC save**.
 
-### Save import
+### Save import and compatibility
+
+Supported input: compatible raw PC `userdata` files. Specific PC port versions, native PS4 saves and emulator formats are not confirmed in this documentation. Manual tracking does not require a save import.
 
 Nightfall reads a supported raw PC `userdata` file and previews the matches. Applying them updates your Nightfall checklist and leaves your game file untouched. Items carried over from NG+ can produce matches from earlier cycles.
 
 To move a profile to another PC, use **Settings → Saves → Transfer checklist**. The JSON file contains your tracker progress, not a playable game save.
+
+## Download verification
+
+The SHA-256 digest published by GitHub for `NightfallV1.zip` is listed in [SHA256SUMS.txt](SHA256SUMS.txt). In PowerShell, from the download folder, run:
+
+```powershell
+Get-FileHash .\NightfallV1.zip -Algorithm SHA256
+```
+
+Compare the result with the published digest. Matching hashes verify file identity, not safety. If antivirus flags the file, do not bypass warnings blindly; see [Security](SECURITY.md). No antivirus detection is asserted to be a confirmed false positive.
 
 ## Support Nightfall
 
