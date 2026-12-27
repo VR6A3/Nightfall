@@ -11,7 +11,9 @@ Planned areas of improvement (not release commitments):
 
 **Current baseline:** Windows with SuperMendo's Bloodborne PC port is the only creator-tested configuration.
 
-### shadPS4 save support — planned
+Other implementations may already be compatible due to shared save structures; official compatibility remains pending further testing.
+
+### shadPS4 save compatibility — validation planned
 
 - [ ] Inspect representative shadPS4 saves and validate format compatibility.
 - [ ] Add save detection and manual selection where appropriate.
