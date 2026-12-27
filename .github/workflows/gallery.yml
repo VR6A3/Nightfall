@@ -1,0 +1,32 @@
+name: Capture Nightfall release gallery
+on:
+  push:
+    branches: [capture-release-1-0-0]
+permissions:
+  contents: read
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Render the verified release interface in Chrome
+        run: |
+          curl -fLsS https://github.com/VR6A3/Nightfall/releases/download/1.0.0/NightfallV1.zip -o release.zip
+          echo '9e39bb63adc13cf8663e1559b80f7c5090cb6b20ebffeb128d25a49278d42807  release.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import zipfile, io, pathlib, subprocess
+          exe=zipfile.ZipFile('release.zip').read('Nightfall.exe')
+          app=zipfile.ZipFile(io.BytesIO(exe[2939616:2939616+53505438])).read('index.html')
+          output=pathlib.Path('screens')
+          output.mkdir()
+          page=pathlib.Path('view.html').resolve()
+          for name,tab in [('overview','Home'),('map','Maps'),('tools','Hunter tools'),('quests','People'),('bosses','Bosses')]:
+              script="<script>addEventListener('load',()=>{setTimeout(()=>{go("+repr(tab)+");if(typeof revealPage==='function')revealPage()},350)})</script>"
+              page.write_bytes(app+script.encode())
+              subprocess.run(['google-chrome','--headless','--disable-gpu','--hide-scrollbars','--window-size=1600,1000','--virtual-time-budget=5000','--user-data-dir=/tmp/nightfall-'+name,'--screenshot='+str((output/(name+'.png')).resolve()),page.as_uri()],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-gallery
+          path: screens/*.png
+          retention-days: 1
