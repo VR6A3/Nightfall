@@ -46,6 +46,10 @@ Nightfall reads a supported raw PC `userdata` file and previews the matches. App
 
 To move a profile to another PC, use **Settings → Saves → Transfer checklist**. The JSON file contains your tracker progress, not a playable game save.
 
+## Support Nightfall
+
+Nightfall is free and will remain free. If you enjoy using it and would like to support its continued development, you can [support Nightfall on Ko-fi](https://ko-fi.com/vr6a3). Donations are entirely optional.
+
 ## Feedback
 
 [Open an issue](https://github.com/VR6A3/Nightfall/issues/new) with the affected area or item, what you expected and what happened. Please keep personal save files out of public issues.
