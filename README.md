@@ -2,7 +2,7 @@
 
 ![Nightfall](assets/banner.jpg)
 
-[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png)
+[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) [![Total downloads](https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&label=downloads&labelColor=202b3b&color=455d76)](https://github.com/VR6A3/Nightfall/releases)
 
 An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
 
