@@ -1,11 +1,11 @@
-# Desktop source publication
+# Nightfall v1.1 source status
 
-Nightfall's intended desktop software license is GNU GPL v3.0. Before publishing a GPL-covered binary release:
+[Desktop source and build instructions](desktop/) · [Windows release](https://github.com/VR6A3/Nightfall/releases/tag/1.1.0)
 
-- Obtain the original application source corresponding to the released executable.
-- Review third-party dependencies and assets for redistribution and license compatibility.
-- Remove private credentials, personal saves and other sensitive data.
-- Include the complete corresponding source, build scripts, dependency information and tested build instructions.
-- Publish the source and license notices alongside the matching binary release.
+The [editable UI](desktop/ui.html) includes the JavaScript, CSS, checklist data and save parser. [prepare.py](desktop/prepare.py) reads media from the verified v1.1 ZIP without executing the program. The reconstructed HTML matches the complete embedded index.html byte for byte.
 
-Do not assume the GitHub-generated source ZIP contains desktop application source: this repository currently hosts the website and documentation.
+The Go launcher comes from an earlier Nightfall source archive. Its dependency versions and function locations are consistent with the shipped program. The v1.1 release reused a compiled launcher. A full rebuild of the Windows executable, including its icon and manifest resources, remains unverified.
+
+Use the desktop folder on **main**. The original 1.1.0 tag predates this source publication. Its automatic GitHub source archives do not include these files.
+
+A standalone source distribution still needs independently distributable media or replacements, a reviewed resource build and a verified Windows build. See [credits](desktop/CREDITS.txt) and [third-party notices](desktop/NOTICES.txt).
