@@ -6,8 +6,6 @@
 
 Track your progress through **Bloodborne** and **The Old Hunters** on Windows. Find pickups on interactive maps, check off bosses and catch missable quests before you advance the story.
 
-**51.7 MB** · Extract the ZIP and run `Nightfall.exe`. [Release notes](https://github.com/VR6A3/Nightfall/releases/latest)
-
 **New in v1.1.1** · Faster startup, smoother maps and tighter Chalice layouts. Save refresh now keeps custom hunter names, and transparency adjusts from 0% to 10% in half-point steps.
 
 **Updating from v1.1?** Close Nightfall before replacing the EXE. Your profiles should carry over. For a backup, export your checklist under **Settings → Saves → Transfer checklist**.
