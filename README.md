@@ -99,12 +99,6 @@ Get-FileHash .\Nightfallv1.1.zip -Algorithm SHA256
 
 Compare the result with the v1.1 entry in [SHA256SUMS.txt](SHA256SUMS.txt). A match confirms you have the published file. If antivirus flags it, keep protection enabled and [review the security guidance](SECURITY.md).
 
-## Beyond Bloodborne
-
-Bloodborne is our priority. We’d eventually like to bring Nightfall’s maps, quest guides and completion tracking to other Souls games and beyond.
-
-We’re interested in Demon’s Souls, the Dark Souls trilogy, Sekiro and Elden Ring. Each companion would follow the game’s own progression and include save imports where possible. We haven’t announced any new projects.
-
 ## License and source availability
 
 Original Nightfall code in this repository is licensed under [GNU GPL v3.0](LICENSE). Third-party assets, game artwork, screenshots, trademarks and dependencies remain subject to their respective rights and licenses. The GPL does not grant rights to Bloodborne assets.
