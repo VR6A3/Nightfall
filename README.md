@@ -6,15 +6,19 @@
 
 Track your progress through **Bloodborne** and **The Old Hunters** on Windows. Find pickups on interactive maps, check off bosses and catch missable quests before you advance the story.
 
-## [Download Nightfall v1.1 for Windows x64](https://github.com/VR6A3/Nightfall/releases/download/1.1.0/Nightfallv1.1.zip)
+## [Download Nightfall v1.1.1 for Windows x64](https://github.com/VR6A3/Nightfall/releases/download/1.1.1/Nightfallv1.1.1.zip)
 
-[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/download/1.1.0/Nightfallv1.1.zip) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
+[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/download/1.1.1/Nightfallv1.1.1.zip) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
 
 **51.7 MB** · Extract the ZIP and run `Nightfall.exe`. [Release notes](https://github.com/VR6A3/Nightfall/releases/latest)
 
+**New in v1.1.1** · Faster startup, smoother maps and tighter Chalice layouts. Save refresh now keeps custom hunter names, and transparency adjusts from 0% to 10% in half-point steps.
+
+**Updating from v1.1?** Close Nightfall before replacing the EXE. Your profiles should carry over. For a backup, export your checklist under **Settings → Saves → Transfer checklist**.
+
 **Your progress stays on your PC.** Nightfall is free and requires no account. Track progress manually or preview a read-only save import.
 
-[Security & privacy](SECURITY.md) · [Verify the ZIP](#download-verification) · [Desktop source](desktop/)
+[Security & privacy](SECURITY.md) · [Verify the ZIP](#download-verification) · [Source & build instructions](#license-and-source-availability)
 
 ![Nightfall tour showing hunter profiles, a pickup map and the Hunter’s Tools checklist](screens/nightfall-tour.gif)
 
@@ -94,16 +98,16 @@ To move a profile to another PC, use **Settings → Saves → Transfer checklist
 Open PowerShell in the folder where you downloaded the ZIP and run this command.
 
 ```powershell
-Get-FileHash .\Nightfallv1.1.zip -Algorithm SHA256
+Get-FileHash .\Nightfallv1.1.1.zip -Algorithm SHA256
 ```
 
-Compare the result with the v1.1 entry in [SHA256SUMS.txt](SHA256SUMS.txt). A match confirms you have the published file. If antivirus flags it, keep protection enabled and [review the security guidance](SECURITY.md).
+Compare the result with the v1.1.1 entry in [SHA256SUMS.txt](SHA256SUMS.txt). A match confirms you have the published file. If antivirus flags it, keep protection enabled and [review the security guidance](SECURITY.md).
 
 ## License and source availability
 
 Original Nightfall code in this repository is licensed under [GNU GPL v3.0](LICENSE). Third-party assets, game artwork, screenshots, trademarks and dependencies remain subject to their respective rights and licenses. The GPL does not grant rights to Bloodborne assets.
 
-The [desktop source on main](desktop/) includes the v1.1 interface, save parser, Windows launcher and build instructions. The interface matches the one in the release. Rebuilding it currently requires the release ZIP for media. We haven’t yet verified a full rebuild of the Windows executable. [What’s included](SOURCE_RELEASE.md)
+The [v1.1.1 Windows ZIP](https://github.com/VR6A3/Nightfall/releases/download/1.1.1/Nightfallv1.1.1.zip) includes the matching launcher source and a script to extract the interface and artwork from `Nightfall.exe`. See `Source/BUILD.md` inside the ZIP. The [desktop folder](desktop/) documents the earlier v1.1 build.
 
 ## Credits
 
