@@ -2,7 +2,7 @@
 
 ![Nightfall](assets/banner.jpg)
 
-[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) <a href="https://github.com/VR6A3/Nightfall/releases"><img src="https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&amp;label=downloads&amp;labelColor=202b3b&amp;color=455d76" alt="Total downloads" height="28"></a> <a href="https://ko-fi.com/vr6a3"><img src="assets/kofi.png" alt="Support on Ko-fi" height="28" width="127"></a>
+[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) <a href="https://ko-fi.com/vr6a3"><img src="assets/kofi.png" alt="Support on Ko-fi" height="28" width="127"></a> <a href="https://github.com/VR6A3/Nightfall/releases"><img src="https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&amp;label=Downloads&amp;labelColor=26384c&amp;color=26384c" alt="Total downloads" height="28"></a>
 
 Track your progress through **Bloodborne** and **The Old Hunters** on Windows. Find pickups on interactive maps, check off bosses and catch missable quests before you advance the story.
 
