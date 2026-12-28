@@ -2,13 +2,9 @@
 
 ![Nightfall](assets/banner.jpg)
 
-[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) [![Total downloads](https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&label=downloads&labelColor=202b3b&color=455d76)](https://github.com/VR6A3/Nightfall/releases)
+[![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) <a href="https://github.com/VR6A3/Nightfall/releases"><img src="https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&amp;label=downloads&amp;labelColor=202b3b&amp;color=455d76" alt="Total downloads" height="28"></a> <a href="https://ko-fi.com/vr6a3"><img src="assets/kofi.png" alt="Support on Ko-fi" height="28" width="127"></a>
 
 Track your progress through **Bloodborne** and **The Old Hunters** on Windows. Find pickups on interactive maps, check off bosses and catch missable quests before you advance the story.
-
-## [Download Nightfall v1.1.1 for Windows x64](https://github.com/VR6A3/Nightfall/releases/download/1.1.1/Nightfallv1.1.1.zip)
-
-[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/download/1.1.1/Nightfallv1.1.1.zip) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
 
 **51.7 MB** · Extract the ZIP and run `Nightfall.exe`. [Release notes](https://github.com/VR6A3/Nightfall/releases/latest)
 
