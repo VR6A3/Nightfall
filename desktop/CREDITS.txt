@@ -1,0 +1,15 @@
+﻿Nightfall by VR6. Unofficial Bloodborne companion.
+Game artwork and screenshots belong to their respective owners, including
+Sony Computer Entertainment and FromSoftware. Maps credited to Future Press
+and Bloodborne Wiki contributors. See Sources and coverage inside Nightfall.
+https://www.bloodborne-wiki.com/2024/07/story-chalice-dungeons-maps.html
+https://www.bloodborne-wiki.com/2017/03/treasures.html
+https://www.bloodborne-wiki.com/p/chalices.html
+https://www.bloodborne-wiki.com/p/bosses.html
+Wiki data adapted, reorganized and annotated for checklists and map markers.
+Adapted wiki material under CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+PC format reference, item identifiers and icons via Noxde and contributors,
+https://github.com/Noxde/Bloodborne-save-editor (GPL v3). Read-only parser.
+Nightfall application code is provided under GPL v3 without warranty.
+Third-party assets retain their original rights. No redistribution rights
+for third-party artwork, maps or screenshots are granted by this package.
