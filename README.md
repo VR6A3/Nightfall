@@ -4,11 +4,17 @@
 
 [![Releases](assets/release.png)](https://github.com/VR6A3/Nightfall/releases) ![Windows x64](assets/windows.png) ![Free](assets/free.png) [![Total downloads](https://img.shields.io/github/downloads/VR6A3/Nightfall/total?style=flat&label=downloads&labelColor=202b3b&color=455d76)](https://github.com/VR6A3/Nightfall/releases)
 
-An offline Windows companion for **Bloodborne** and **The Old Hunters**. Track a hunter from the first lamp through New Game Plus, follow NPC quests and find missing equipment on interactive maps.
+Track **Bloodborne** and **The Old Hunters** on Windows. Find pickups on interactive maps, check off bosses and catch missable quests before you advance the story.
 
-[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/latest) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
+## [Download Nightfall v1.1 for Windows x64](https://github.com/VR6A3/Nightfall/releases/download/1.1.0/Nightfallv1.1.zip)
 
-**[Download latest release](https://github.com/VR6A3/Nightfall/releases/latest) · [Support Nightfall on Ko-fi](https://ko-fi.com/vr6a3)**
+[![Download for Windows](assets/download.png)](https://github.com/VR6A3/Nightfall/releases/download/1.1.0/Nightfallv1.1.zip) [![Support on Ko-fi](assets/kofi.png)](https://ko-fi.com/vr6a3)
+
+**51.7 MB** · Extract the ZIP and run `Nightfall.exe`. [Release notes](https://github.com/VR6A3/Nightfall/releases/latest) · [Support on Ko-fi](https://ko-fi.com/vr6a3)
+
+**Your progress stays on your PC.** No account required. Track everything manually or preview a read-only save import. Only the SuperMendo PC port has been tested. [Security & privacy](SECURITY.md) · [Verify the ZIP](#download-verification) · [Desktop source](desktop/)
+
+![Nightfall tour showing hunter profiles, a pickup map and the Hunter Tools checklist](screens/nightfall-tour.gif)
 
 [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [FAQ](FAQ.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
@@ -65,7 +71,7 @@ Nightfall runs alongside the game on Windows x64. It stores progress locally and
 
 1. [Open the latest release](https://github.com/VR6A3/Nightfall/releases/latest) and download the Windows ZIP under Assets.
 2. Extract the ZIP and run `Nightfall.exe`.
-3. Select an empty profile and name your hunter, or choose **Import PC save**.
+3. Click an empty save slot to choose a PC save, or start tracking manually. Use **Manage profiles** to rename your hunter.
 
 ### Save import and compatibility
 
@@ -85,13 +91,13 @@ To move a profile to another PC, use **Settings → Saves → Transfer checklist
 
 ## Download verification
 
-For [release 1.0.0](https://github.com/VR6A3/Nightfall/releases/tag/1.0.0), the SHA-256 digest published by GitHub for `NightfallV1.zip` is listed in [SHA256SUMS.txt](SHA256SUMS.txt). In PowerShell, from the download folder, run:
+In your downloads folder, open PowerShell and run
 
 ```powershell
-Get-FileHash .\NightfallV1.zip -Algorithm SHA256
+Get-FileHash .\Nightfallv1.1.zip -Algorithm SHA256
 ```
 
-Compare the result with the published digest. Matching hashes verify file identity, not safety. If antivirus flags the file, do not bypass warnings blindly; see [Security](SECURITY.md). No antivirus detection is asserted to be a confirmed false positive.
+Compare the result with the v1.1 entry in [SHA256SUMS.txt](SHA256SUMS.txt). A match confirms you have the published file. If antivirus flags it, keep protection enabled and [review the security guidance](SECURITY.md).
 
 ## Beyond Bloodborne
 
@@ -109,7 +115,7 @@ Nightfall is free and will remain free. If you enjoy using it and would like to 
 
 Original Nightfall code in this repository is licensed under [GNU GPL v3.0](LICENSE). Third-party assets, game artwork, screenshots, trademarks and dependencies remain subject to their respective rights and licenses; this license does not grant rights to Bloodborne assets.
 
-The desktop application is intended to become open source under GPL v3. Its corresponding source code and build instructions are not yet published in this repository. The existing binary release is not represented as a complete GPL source distribution. See [source publication checklist](SOURCE_RELEASE.md) for the remaining work.
+The [desktop source on main](desktop/) includes the v1.1 interface, save parser, Windows launcher and build instructions. The interface matches the one in the release. Rebuilding it currently requires the release ZIP for media. The full Windows executable rebuild remains unverified. [What’s included](SOURCE_RELEASE.md)
 
 ## Credits
 
@@ -121,4 +127,4 @@ The desktop application is intended to become open source under GPL v3. Its corr
 
 ---
 
-Created by **VR6 and his wife Red**. This repository hosts the project website and documentation. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
+Created by **VR6 and his wife Red**. Nightfall is an unofficial fan project independent of FromSoftware and Sony Interactive Entertainment. Bloodborne and The Old Hunters belong to their respective rights holders.
