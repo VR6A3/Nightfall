@@ -53,7 +53,7 @@ Explore 27 area maps and 31 Chalice Dungeon layers. Check off individual pickups
 [View Hunter’s Tools at full size](screens/tools.png)
 
 <details>
-<summary>NPC quests and boss records (spoilers)</summary>
+<summary><kbd><strong>　Click to show or hide screenshots　</strong></kbd>　<strong>NPC quests and boss records</strong> (spoilers)</summary>
 
 [![NPC quest selection](screens/quests.png)](screens/quests.png)
 
