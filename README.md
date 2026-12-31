@@ -40,6 +40,21 @@ Include your operating system, emulator or port version, and Nightfall version i
 
 [View overview at full size](screens/overview.png)
 
+### Moon Phases
+
+Choose a theme in **Settings** or turn on **Automatic theme switching** to match your hunter’s world phase when you import a save. Select any image to see it at full size.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><strong>Evening</strong><br><a href="screens/evening.png"><img src="screens/evening.png" alt="Nightfall overview in the Evening theme"></a></td>
+    <td width="50%" align="center"><strong>Dusk</strong><br><a href="screens/dusk.png"><img src="screens/dusk.png" alt="Nightfall overview in the Dusk theme"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><strong>Midnight</strong><br><a href="screens/midnight.png"><img src="screens/midnight.png" alt="Nightfall overview in the Midnight theme"></a></td>
+    <td width="50%" align="center"><strong>Bloodmoon</strong><br><a href="screens/bloodmoon.png"><img src="screens/bloodmoon.png" alt="Nightfall overview in the Bloodmoon theme"></a></td>
+  </tr>
+</table>
+
 ### Maps and collections
 
 [![Iosefka’s Clinic map and pickup checklist](screens/map.png)](screens/map.png)
